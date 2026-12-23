@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-22T19:00:38.348Z",
-  "refreshNotes": "Auto-refreshed from 16 farm event pages on Tue, 22 Dec 2026 19:00:38 GMT.",
+  "lastUpdated": "2026-12-23T18:52:43.805Z",
+  "refreshNotes": "Auto-refreshed from 16 farm event pages on Wed, 23 Dec 2026 18:52:43 GMT.",
   "events": [
     {
       "name": "3rd Annual Bavarian Winterfest",
@@ -9,6 +9,16 @@
       "location": "Blake&#8217;s Orchard &#038; Cider Mill, 17985 Armada Center Rd, Armada, MI",
       "description": "<p>Saturday, January 16 (12–7pm) and Sunday, January 17 (12–6pm) at Blake\\'s Orchard & Cider Mill: sauerkraut workshops, stein painting, German food, beer & cider, live music and games.</p>\\n",
       "url": "https://blakefarms.com/event/bavarian-winterfest-2027/",
+      "sourceType": "google",
+      "sourceLabel": "Blake Farms"
+    },
+    {
+      "name": "Renew + Reset: A Winter Yoga Experience at Blake’s",
+      "date": "2027-01-24",
+      "time": "3:00 PM–4:15 PM",
+      "location": "Blake&#8217;s Orchard &#038; Cider Mill, 17985 Armada Center Rd, Armada, MI",
+      "description": "<p>As we welcome a new year, take time to reset your mind, body and spirit with an all-levels yoga practice incorporating breathwork and meditation, followed by donuts and cider.</p>\\n",
+      "url": "https://blakefarms.com/event/nye-yoga-2027/",
       "sourceType": "google",
       "sourceLabel": "Blake Farms"
     },
